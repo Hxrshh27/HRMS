@@ -1,0 +1,746 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PROJECT\\HR-Management-Capstone\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Services\\EmployeeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Services\\EmployeeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Models\\LeaveRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Models\\LeaveRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Models\\Employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Models\\Employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Models\\Department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Models\\Department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\database\\HRMiniDB_Full_Setup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:database\\HRMiniDB_Full_Setup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Infrastructure\\Repositories\\EmployeeRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Infrastructure\\Repositories\\EmployeeRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\AddEmployee.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\pages\\AddEmployee.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\Employees.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\pages\\Employees.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\Dashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\pages\\Dashboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Infrastructure\\Repositories\\LeaveRequestRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Infrastructure\\Repositories\\LeaveRequestRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Infrastructure\\Data\\HRManagementDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Infrastructure\\Data\\HRManagementDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Services\\LeaveRequestService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Services\\LeaveRequestService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\ILeaveRequestService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Interfaces\\ILeaveRequestService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\ILeaveRequestRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Interfaces\\ILeaveRequestRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\IEmployeeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Interfaces\\IEmployeeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\IEmployeeRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Interfaces\\IEmployeeRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.API\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Controllers\\LeaveRequestsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.API\\Controllers\\LeaveRequestsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Controllers\\EmployeesController.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.API\\Controllers\\EmployeesController.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Controllers\\DashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.API\\Controllers\\DashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\LeaveRequests.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\pages\\LeaveRequests.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\services\\leaveService.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\services\\leaveService.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\services\\employeeService.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\services\\employeeService.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\LeaveApprovalDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\DTOs\\LeaveApprovalDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\LeaveRequestCreateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\DTOs\\LeaveRequestCreateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\EmployeeUpdateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\DTOs\\EmployeeUpdateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\EmployeeCreateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\DTOs\\EmployeeCreateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\ApplyLeave.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\pages\\ApplyLeave.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\App.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\App.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.API\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HARSH PATEL\\AppData\\Roaming\\NuGet\\nuget.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\styles\\custom.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\styles\\custom.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\Navbar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\components\\Navbar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\types\\LeaveRequest.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\types\\LeaveRequest.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\types\\Department.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\types\\Department.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\types\\Employee.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\types\\Employee.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\services\\dashboardService.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\services\\dashboardService.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\LeaveTable.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\components\\LeaveTable.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\EmployeeTable.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\components\\EmployeeTable.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\DashboardCards.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\hr-frontend\\src\\components\\DashboardCards.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\InvalidLeaveRequestException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Exceptions\\InvalidLeaveRequestException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\ResourceNotFoundException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Exceptions\\ResourceNotFoundException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\LeaveBalanceExceededException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Exceptions\\LeaveBalanceExceededException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\DuplicateEmployeeException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\HRManagement.Core\\Exceptions\\DuplicateEmployeeException.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\HR-Management-Capstone\\database\\HRMiniDB_Full_Setup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:database\\HRMiniDB_Full_Setup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HRMiniDB_Full_Setup.sql ",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\database\\HRMiniDB_Full_Setup.sql",
+              "RelativeDocumentMoniker": "database\\HRMiniDB_Full_Setup.sql",
+              "ToolTip": "HRMiniDB_Full_Setup.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-16T11:16:34.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "backend\\HRManagement.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:15:47.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Models\\Department.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Models\\Department.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:11:52.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Models\\Employee.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Models\\Employee.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Models\\Employee.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:11:45.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Models\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Models\\LeaveRequest.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Models\\LeaveRequest.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Models\\LeaveRequest.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:12:00.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Services\\EmployeeService.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:14:30.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddEmployee.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\AddEmployee.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\pages\\AddEmployee.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\AddEmployee.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\pages\\AddEmployee.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:25:35.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employees.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\Employees.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\pages\\Employees.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\Employees.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\pages\\Employees.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:25:27.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\Dashboard.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\pages\\Dashboard.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\Dashboard.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\pages\\Dashboard.tsx",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAGEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:25:17.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LeaveRequestRepository.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Infrastructure\\Repositories\\LeaveRequestRepository.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Infrastructure\\Repositories\\LeaveRequestRepository.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Infrastructure\\Repositories\\LeaveRequestRepository.cs",
+              "RelativeToolTip": "backend\\HRManagement.Infrastructure\\Repositories\\LeaveRequestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:15:55.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HRManagementDbContext.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Infrastructure\\Data\\HRManagementDbContext.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Infrastructure\\Data\\HRManagementDbContext.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Infrastructure\\Data\\HRManagementDbContext.cs",
+              "RelativeToolTip": "backend\\HRManagement.Infrastructure\\Data\\HRManagementDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:15:33.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LeaveRequestService.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Services\\LeaveRequestService.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Services\\LeaveRequestService.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Services\\LeaveRequestService.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Services\\LeaveRequestService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:14:40.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ILeaveRequestService.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\ILeaveRequestService.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Interfaces\\ILeaveRequestService.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\ILeaveRequestService.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Interfaces\\ILeaveRequestService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:14:10.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ILeaveRequestRepository.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\ILeaveRequestRepository.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Interfaces\\ILeaveRequestRepository.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\ILeaveRequestRepository.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Interfaces\\ILeaveRequestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:13:41.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Interfaces\\IEmployeeService.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\IEmployeeService.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Interfaces\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:13:50.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Interfaces\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:13:34.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.API\\Program.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Program.cs",
+              "RelativeToolTip": "backend\\HRManagement.API\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T16:28:38.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LeaveRequestsController.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Controllers\\LeaveRequestsController.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.API\\Controllers\\LeaveRequestsController.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Controllers\\LeaveRequestsController.cs",
+              "RelativeToolTip": "backend\\HRManagement.API\\Controllers\\LeaveRequestsController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:10:59.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "backend\\HRManagement.API\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:10:38.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.API\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "backend\\HRManagement.API\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:11:12.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LeaveRequests.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\LeaveRequests.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\pages\\LeaveRequests.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\LeaveRequests.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\pages\\LeaveRequests.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:25:43.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "leaveService.ts",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\services\\leaveService.ts",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\services\\leaveService.ts",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\services\\leaveService.ts",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\services\\leaveService.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:26:09.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "employeeService.ts",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\services\\employeeService.ts",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\services\\employeeService.ts",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\services\\employeeService.ts",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\services\\employeeService.ts",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:26:01.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LeaveApprovalDto.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\LeaveApprovalDto.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\DTOs\\LeaveApprovalDto.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\LeaveApprovalDto.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\DTOs\\LeaveApprovalDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:12:44.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LeaveRequestCreateDto.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\LeaveRequestCreateDto.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\DTOs\\LeaveRequestCreateDto.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\LeaveRequestCreateDto.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\DTOs\\LeaveRequestCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:12:35.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EmployeeUpdateDto.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\EmployeeUpdateDto.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\DTOs\\EmployeeUpdateDto.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\EmployeeUpdateDto.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\DTOs\\EmployeeUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:12:22.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EmployeeCreateDto.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\EmployeeCreateDto.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\DTOs\\EmployeeCreateDto.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\DTOs\\EmployeeCreateDto.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\DTOs\\EmployeeCreateDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:12:15.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ApplyLeave.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\ApplyLeave.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\pages\\ApplyLeave.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\pages\\ApplyLeave.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\pages\\ApplyLeave.tsx",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAwIIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:25:51.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "App.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\App.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\App.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\App.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\App.tsx",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:27:43.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "backend\\HRManagement.API\\appsettings.json",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.API\\appsettings.json",
+              "RelativeToolTip": "backend\\HRManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-16T16:14:07.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "nuget.config",
+              "DocumentMoniker": "C:\\Users\\HARSH PATEL\\AppData\\Roaming\\NuGet\\nuget.config",
+              "ToolTip": "C:\\Users\\HARSH PATEL\\AppData\\Roaming\\NuGet\\nuget.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-16T16:35:28.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "custom.css",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\styles\\custom.css",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\styles\\custom.css",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\styles\\custom.css",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\styles\\custom.css",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-16T09:27:09.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Navbar.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\Navbar.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\components\\Navbar.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\Navbar.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\components\\Navbar.tsx",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvywAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:24:37.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "main.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\main.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\main.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\main.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\main.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:27:22.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LeaveRequest.ts",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\types\\LeaveRequest.ts",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\types\\LeaveRequest.ts",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\types\\LeaveRequest.ts",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\types\\LeaveRequest.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:26:56.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Department.ts",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\types\\Department.ts",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\types\\Department.ts",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\types\\Department.ts",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\types\\Department.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:26:46.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Employee.ts",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\types\\Employee.ts",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\types\\Employee.ts",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\types\\Employee.ts",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\types\\Employee.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:26:35.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "dashboardService.ts",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\services\\dashboardService.ts",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\services\\dashboardService.ts",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\services\\dashboardService.ts",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\services\\dashboardService.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:26:22.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LeaveTable.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\LeaveTable.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\components\\LeaveTable.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\LeaveTable.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\components\\LeaveTable.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:25:08.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EmployeeTable.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\EmployeeTable.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\components\\EmployeeTable.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\EmployeeTable.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\components\\EmployeeTable.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:24:58.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DashboardCards.tsx",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\DashboardCards.tsx",
+              "RelativeDocumentMoniker": "frontend\\hr-frontend\\src\\components\\DashboardCards.tsx",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\frontend\\hr-frontend\\src\\components\\DashboardCards.tsx",
+              "RelativeToolTip": "frontend\\hr-frontend\\src\\components\\DashboardCards.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-03-16T09:24:46.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "InvalidLeaveRequestException.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\InvalidLeaveRequestException.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Exceptions\\InvalidLeaveRequestException.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\InvalidLeaveRequestException.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Exceptions\\InvalidLeaveRequestException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:15:20.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ResourceNotFoundException.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\ResourceNotFoundException.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Exceptions\\ResourceNotFoundException.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\ResourceNotFoundException.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Exceptions\\ResourceNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:15:07.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LeaveBalanceExceededException.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\LeaveBalanceExceededException.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Exceptions\\LeaveBalanceExceededException.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\LeaveBalanceExceededException.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Exceptions\\LeaveBalanceExceededException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:14:56.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DuplicateEmployeeException.cs",
+              "DocumentMoniker": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\DuplicateEmployeeException.cs",
+              "RelativeDocumentMoniker": "backend\\HRManagement.Core\\Exceptions\\DuplicateEmployeeException.cs",
+              "ToolTip": "D:\\PROJECT\\HR-Management-Capstone\\backend\\HRManagement.Core\\Exceptions\\DuplicateEmployeeException.cs",
+              "RelativeToolTip": "backend\\HRManagement.Core\\Exceptions\\DuplicateEmployeeException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T09:14:49.1Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

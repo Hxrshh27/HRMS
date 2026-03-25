@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\backend\\HRManagement.API",
+    "\\backend\\HRManagement.API\\Controllers",
+    "\\backend\\HRManagement.Core",
+    "\\backend\\HRManagement.Core\\DTOs",
+    "\\backend\\HRManagement.Core\\Interfaces",
+    "\\backend\\HRManagement.Core\\Models",
+    "\\backend\\HRManagement.Core\\Services",
+    "\\database"
+  ],
+  "SelectedNode": "\\backend\\HRManagement.API\\Controllers\\DashboardController.cs",
+  "PreviewInSolutionExplorer": false
+}
